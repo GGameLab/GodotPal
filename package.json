@@ -1,0 +1,33 @@
+{
+    "name":  "godotpal",
+    "version":  "0.1.0",
+    "description":  "Combined MCP server and Codex skill for Godot 4.6+ workflows",
+    "type":  "module",
+    "bin":  {
+                "godotpal":  "./build/index.js"
+            },
+    "files":  [
+                  "build",
+                  "addons",
+                  "scripts",
+                  "skills",
+                  "README.md"
+              ],
+    "scripts":  {
+                    "build":  "tsc",
+                    "start":  "node build/index.js",
+                    "watch":  "tsc --watch",
+                    "docs:prepare":  "node ./scripts/bootstrap-docs.mjs",
+                    "setup":  "node ./scripts/run-setup.mjs"
+                },
+    "dependencies":  {
+                         "@modelcontextprotocol/sdk":  "0.6.0"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.13.10",
+                            "typescript":  "^5.8.2"
+                        },
+    "engines":  {
+                    "node":  "\u003e=20.0.0"
+                }
+}
